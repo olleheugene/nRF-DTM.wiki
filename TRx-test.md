@@ -1,4 +1,4 @@
-### Prerequisite 
+### Praparation
 ![1552545829421](https://github.com/olleheugene/nRF-DTM/blob/master/pics/1552545829421.png)
 - DK x 2EA 
 - PC x 1EA or 2EA 
