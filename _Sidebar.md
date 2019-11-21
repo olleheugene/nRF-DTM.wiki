@@ -5,5 +5,5 @@
 
 ----
 **Simple Test**
-* [[T/Rx test]]
+* [[TRx test]]
 * [[Tx test with RSSI viewer]]
