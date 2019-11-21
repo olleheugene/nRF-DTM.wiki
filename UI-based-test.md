@@ -1,5 +1,3 @@
-## UI based testing
-
 ### Basic environment
 
 ![1552528713853](https://github.com/olleheugene/nRF-DTM/blob/master/pics/1552528713853.png)
