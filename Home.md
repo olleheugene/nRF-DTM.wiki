@@ -1,1 +1,4 @@
-# nRF DTM(Direct Test Mode) 
+## Getting Started
+* [[UI Based Test]]
+* [[Direct terminal command]]
+* [[CLI shell]]
