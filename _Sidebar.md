@@ -4,8 +4,5 @@
 * [[CLI shell]]
 
 ----
+**Simple Test**
 
-* [API](http://doc.opalang.org/)
-* [[Reference Card]]
-* [[Frequently Asked Questions]]
-* [[Troubleshooting]]
