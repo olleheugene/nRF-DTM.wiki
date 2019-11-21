@@ -5,4 +5,6 @@
 
 ----
 **Simple Test**
-
+* [[Preparation]]
+* [[T/Rx test]]
+* [[Tx test with RSSI viewer]]
