@@ -1,6 +1,7 @@
 * [[Getting started]]
 * [[UI Based Test]]
-* [[Direct Terminal]]
+* [[Direct terminal command]]
+* [[CLI shell]]
 
 ----
 
