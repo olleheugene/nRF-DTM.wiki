@@ -21,4 +21,4 @@
 6. If you start nRF DTM successfully the RSSI viewer will show as below picture.
    It can be used simple measurement of Tx power level or frequency shift(if it has big gap)
    
-   ![](https://github.com/olleheugene/nRF-DTM/blob/master/pics/1543300108933.png)
+   ![](https://github.com/olleheugene/nRF-DTM/blob/master/pics/RSSI_Viewer.png)
