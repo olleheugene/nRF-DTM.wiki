@@ -13,4 +13,6 @@
 3. Set the B's nRF DTM as Receiver and congifures Channel/PHY/Run Time
    ("Run time" item sets to whatever you want)
 4. Check the PER on B's nRF DTM after timer expired 
+![1552545829421](https://github.com/olleheugene/nRF-DTM/blob/master/pics/Main.gif)
+
 
