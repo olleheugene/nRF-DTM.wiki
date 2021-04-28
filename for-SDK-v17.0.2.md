@@ -12,3 +12,5 @@
 
 ※ **_There is a bug in SDK 17.0.2 DTM example, so you should apply that patch for a larger packet size test._**
 
+* [[Bug in ble_dtm for packet lengths > 0x3F (SDK 17.0.2)]](https://devzone.nordicsemi.com/f/nordic-q-a/69663/bug-in-ble_dtm-for-packet-lengths-0x3f-sdk-17-0-2)
+
