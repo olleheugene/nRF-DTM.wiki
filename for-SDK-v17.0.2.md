@@ -10,3 +10,5 @@
 2. Adds the pre-processor definition "READING_AVG_RSSI" in the project file
 ![Definition](https://raw.githubusercontent.com/olleheugene/nRF-DTM/master/pics/Preprocessor.png)
 
+※ **_There is a bug in SDK 17.0.2 DTM example, so you should apply that patch for a larger packet size test._**
+
