@@ -9,5 +9,5 @@
 * [[Tx test with RSSI viewer]]
 
 ----
-**RSSI measurement**
+**Firmware Modification for RSSI**
 * [[for SDK v17.0.2]]
