@@ -10,4 +10,4 @@
 
 ----
 **Firmware Modification for RSSI**
-* [[for SDK v17.0.2]]
+* [[For SDK v17.0.2]]
