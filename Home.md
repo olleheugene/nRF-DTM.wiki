@@ -6,4 +6,4 @@
 * [[TRx test]]
 * [[Tx test with RSSI viewer]]
 ## Firmware Modification to support average RSSI measurement
-* [[for SDK v17.0.2]]
+* [[For SDK v17.0.2]]
