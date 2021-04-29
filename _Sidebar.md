@@ -10,4 +10,4 @@
 
 ----
 **RSSI measurement**
-* for SDK v17.0.2
+* [[for SDK v17.0.2]]
