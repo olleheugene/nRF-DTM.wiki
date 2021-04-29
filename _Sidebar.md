@@ -10,4 +10,4 @@
 
 ----
 **RSSI measurement**
-* [[How to change the FW to support RSSI]]
+* for SDK v17.0.2
