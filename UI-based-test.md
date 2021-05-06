@@ -12,19 +12,23 @@
 ### Transmitter Test
 ![1543299852168](https://github.com/olleheugene/nRF-DTM/blob/master/pics/1543299852168.png)
 1. Selects connected COM port 
-   - If doesn't appear on the COM port list, push the "REFRESH" buuton
+   - If it doesn't appear on the COM port list, push the "REFRESH" button
 2. Configures Channel, Tx power, PHY, Payload Model
-   - If you want non-modulation test, select "Payload Model" to "Constant Carrier"
-3. Set the "Run Time" for amount of time you want to send packets
+   - If you want the non-modulation test, select "Payload Model" to "Constant Carrier"
+3. Set the "Run Time" for the amount of time you want to send packets
    - <Font color=Blue>For infinite transmit test, set the "Run Time" to 0(Zero) </font>
-4. Start Tx test with clicking "Start" button
+4. Start the Tx test by clicking the "Start" button
 
 ### Receiver Test
 ![1552528713853](https://github.com/olleheugene/nRF-DTM/blob/master/pics/1552545829421.png)
 1. Selects connected COM port  
 2. Configures Channel, PHY, Payload Model 
    - If you want non-modulation testing, select "Payload Model" to "Constant Carrier"
-3. Set the "Run Time" for amount of time you want to receive packets
+3. Set the "Run Time" for the amount of time you want to receive packets
    - <Font color=Blue>You can't set the "Run Time" to 0(Zero) due to PER calculation</font>
-4. Start transmitting packets from peer device
-5. Start Rx test with clicking "Start" Button
+4. Start transmitting packets from the peer device
+5. Start Rx test by clicking the "Start" Button
+
+***
+### **\* The channel list is following Bluetooth's official BLE channel table from v2.0.4</font>**
+![BLE Channel](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-00-12/4722.Frequency.PNG)
