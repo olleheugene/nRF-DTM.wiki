@@ -30,5 +30,5 @@
 5. Start Rx test by clicking the "Start" Button
 
 ***
-### **\* The channel list is following Bluetooth's official BLE channel table from v2.0.4</font>**
+### **\* The channel list follows the Bluetooth official BLE channel table of v2.0.4</font>**
 ![BLE Channel](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-00-12/4722.Frequency.PNG)
