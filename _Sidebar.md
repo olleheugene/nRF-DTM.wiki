@@ -11,3 +11,7 @@
 ----
 **Firmware Modification for RSSI**
 * [[Code changes]]
+
+----
+**AoA Tx test result**
+* [[AoA test result]]
