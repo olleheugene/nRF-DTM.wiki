@@ -7,3 +7,5 @@
 * [[Tx test with RSSI viewer]]
 ## Firmware Modification to support average RSSI measurement
 * [[Code Changes]]
+## Direction Finding Test
+* [[AoA test result]]
