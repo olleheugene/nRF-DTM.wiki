@@ -30,5 +30,12 @@
 5. Start Rx test by clicking the "Start" Button
 
 ***
-### **\* The channel list follows the Bluetooth official BLE channel table from DTM v2.0.4</font>**
-![BLE Channel](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-00-12/4722.Frequency.PNG)
+### \* Each version has different channel list information
+1. Only link layer channels are supported in v2.0.x and v2.1.0 
+  * LINK LAYER CHANNEL
+    ![link channel](https://github.com/olleheugene/nRF-DTM/raw/master/pics/link_channels_org.png)
+2. Supports both link/physical layer channels from nRF DTM v2.3.0 ~ 
+  * PHYSICAL LAYER CHANNEL
+    ![link channel](https://github.com/olleheugene/nRF-DTM/raw/master/pics/physical_channels_org.png)
+  * LINK LAYER CHANNEL
+    ![link channel](https://github.com/olleheugene/nRF-DTM/raw/master/pics/link_channels_org.png)
