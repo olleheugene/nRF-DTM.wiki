@@ -25,7 +25,7 @@
 
 3. Open the nRF DTM tool
 
-   ![image-20210915130217979](Resources_Howto/image-20210915130217979.png)
+   ![image-20210915130217979](https://github.com/olleheugene/nRF-DTM/raw/master/pics/image-20210915130217979.png)
 
 4. Select the COM port and the baud rate for the serial converter
 
@@ -35,7 +35,7 @@
 
    - To use Link-Layer Channels, you need to enable the `Link channel mode`
 
-     ![image-20210915114645660](Resources_Howto/image-20210915114645660.png)
+     ![image-20210915114645660](https://github.com/olleheugene/nRF-DTM/raw/master/pics/image-20210915114645660.png)
 
 6. Configure  the run-time
 
@@ -43,7 +43,7 @@
 
 ## Test with Receiver(DK)
 
-![image-20210915125821565](Resources_Howto/image-20210915125821565.png)
+![image-20210915125821565](https://github.com/olleheugene/nRF-DTM/raw/master/pics/image-20210915125821565.png)
 
 RECEIVER 
 
@@ -54,7 +54,7 @@ RECEIVER
 
 ## Test with RSSI viewer
 
-![image-20210915125919019](Resources_Howto/image-20210915125919019.png)
+![image-20210915125919019](https://github.com/olleheugene/nRF-DTM/raw/master/pics/image-20210915125919019.png)
 
 RSSI Viewer
 
@@ -67,7 +67,7 @@ RSSI Viewer
 
 [MTP300A](http://en.tescom.co.kr/product/product1?code=0105)
 
-![image-20210915130102731](Resources_Howto/image-20210915130102731.png)
+![image-20210915130102731](https://github.com/olleheugene/nRF-DTM/raw/master/pics/image-20210915130102731.png)
 
 Tester
 
@@ -79,7 +79,7 @@ Tester
 
 [TC-3000C](http://en.tescom.co.kr/product/product1?code=010100)
 
-![image-20210915130202751](Resources_Howto/image-20210915130202751.png)
+![image-20210915130202751](https://github.com/olleheugene/nRF-DTM/raw/master/pics/image-20210915130202751.png)
 
 Tester
 
