@@ -63,7 +63,7 @@ RSSI Viewer
 3. Select the connected DK (if you didn't flash the firmware for RSSI viewer then it will ask you to flash the firmware)
 4. Start the RSSI viewer
 
-## Test with TC3000C / MTP300A
+## Test with RF test instruments
 
 [MTP300A](http://en.tescom.co.kr/product/product1?code=0105)
 
