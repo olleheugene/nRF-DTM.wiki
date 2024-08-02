@@ -1,7 +1,7 @@
 **Getting started**
 * [[UI-based test]]
 * [[Command Line]]
-* [[shell]]
+* [[CLI shell]]
 
 ----
 **Simple Test**
