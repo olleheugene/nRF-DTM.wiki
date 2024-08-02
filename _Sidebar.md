@@ -1,5 +1,5 @@
 **Getting started**
-* [[UI-based]]
+* [[UI-based test]]
 * [[Commaind Line]]
 * [[shell]]
 
