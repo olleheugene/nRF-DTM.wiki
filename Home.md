@@ -1,6 +1,6 @@
 ## Getting Started
 * [[UI-based test]]
-* [[Command Line test]]
+* [[Command Line]]
 * [[CLI shell]] (only for v1)
 ## Simple Test
 * [[TRx test]]
