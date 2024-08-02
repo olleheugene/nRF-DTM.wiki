@@ -20,12 +20,15 @@ For direct command execution on the Windows terminal
 
 ### Listing DTM available serial ports
 `nRF_DTM_CLI.exe portlist`
+
 ![searchport](https://github.com/olleheugene/nRF-DTM/blob/master/pics/searchport.png)
 
 ### Listing supported features
 `nRF_DTM_CLI.exe showfeature`
+
 ![showfeature](https://github.com/olleheugene/nRF-DTM/blob/master/pics/showfeature.png)
 
 ### Show configuration
 `nRF_DTM_CLI.exe showconfig`
+
 ![showconfig](https://github.com/olleheugene/nRF-DTM/blob/master/pics/showconfig.png)
