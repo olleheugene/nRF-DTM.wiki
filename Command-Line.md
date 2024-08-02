@@ -10,12 +10,22 @@ For direct command execution on the Windows terminal
 3. To test infinite transmission, you can use "--time=0" or change the value of "continuoustx" to "1" in nrfdtm_config.ini.
    To stop the infinite transmission, press the key "CTRL+X"
 
+### Tx Test
+![rx_pass](https://github.com/olleheugene/nRF-DTM/blob/master/pics/tx_test.png)
+
+### Rx Test
+![rx_pass](https://github.com/olleheugene/nRF-DTM/blob/master/pics/rx_pass.png)
+![rx_fail](https://github.com/olleheugene/nRF-DTM/blob/master/pics/rx_fail.png)
+
+
 ### Listing DTM available serial ports
 `nRF_DTM_CLI.exe portlist`
+![searchport](https://github.com/olleheugene/nRF-DTM/blob/master/pics/searchport.png)
 
 ### Listing supported features
 `nRF_DTM_CLI.exe showfeature`
+![showfeature](https://github.com/olleheugene/nRF-DTM/blob/master/pics/showfeature.png)
 
 ### Show configuration
 `nRF_DTM_CLI.exe showconfig`
-
+![showconfig](https://github.com/olleheugene/nRF-DTM/blob/master/pics/showconfig.png)
