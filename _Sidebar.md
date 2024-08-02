@@ -1,6 +1,6 @@
 **Getting started**
-* [[UI-based test]]
-* [[CommaindLine-based test]]
+* [[UI-based]]
+* [[Commaind Line]]
 * [[shell]]
 
 ----
